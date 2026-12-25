@@ -1,0 +1,30 @@
+# Translation & Language
+deep-translator>=1.11.4
+requests
+langdetect
+
+# GUI
+customtkinter
+pillow
+
+# Speech
+SpeechRecognition
+sounddevice
+pyttsx3
+
+# Document Processing
+PyPDF2
+python-docx
+pytesseract
+
+# Web Framework
+flask
+flask-cors
+
+# Data & Export
+pandas
+openpyxl
+reportlab
+
+# Utilities
+colorlog

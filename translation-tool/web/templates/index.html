@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Translation Pro</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0f0f1a;color:#f1f5f9;margin:0;padding:24px}
+.wrap{max-width:900px;margin:auto}h1{margin:0 0 16px}
+.row{display:flex;gap:12px;margin-bottom:12px}select,button,textarea{font:inherit;border-radius:10px;border:1px solid #2d2d44;background:#16213e;color:inherit;padding:10px}
+select{flex:1}textarea{width:100%;height:200px;box-sizing:border-box;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+button{background:#7c3aed;border:0;cursor:pointer;font-weight:600;width:100%;padding:14px}button:disabled{opacity:.6}
+#msg{margin-top:10px;min-height:1.4em;color:#94a3b8}#msg.err{color:#f87171}
+</style></head><body><div class="wrap"><h1>Translation Pro</h1>
+<div class="row"><select id="src">{% for c,n in languages.items() %}<option value="{{c}}">{{n}}</option>{% endfor %}</select>
+<select id="tgt">{% for c,n in languages.items() if c!='auto' %}<option value="{{c}}" {{'selected' if c=='es'}}>{{n}}</option>{% endfor %}</select></div>
+<div class="cols"><textarea id="in" placeholder="Type or paste text… (Ctrl+Enter to translate)"></textarea><textarea id="out" readonly placeholder="Translation"></textarea></div>
+<div style="margin-top:12px"><button id="go">Translate</button></div><div id="msg"></div></div>
+<script>
+const $=id=>document.getElementById(id);
+async function go(){
+  const text=$('in').value.trim(); if(!text){$('msg').className='err';$('msg').textContent='Please enter some text first.';return}
+  $('go').disabled=true;$('msg').className='';$('msg').textContent='Translating…';
+  try{
+    const r=await fetch('/api/translate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,source:$('src').value,target:$('tgt').value})});
+    const d=await r.json();
+    if(d.success){$('out').value=d.translated_text;$('msg').textContent='via '+d.provider}
+    else{$('msg').className='err';$('msg').textContent=d.error||'Translation failed.'}
+  }catch(e){$('msg').className='err';$('msg').textContent='Could not reach the local server.'}
+  $('go').disabled=false;
+}
+$('go').onclick=go;$('in').addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter')go()});
+</script></body></html>

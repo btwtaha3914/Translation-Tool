@@ -1,0 +1,30 @@
+2026-10-02 00:55:39,218 | INFO | __main__ | Starting Translation Pro v2.0.0
+2026-10-02 00:55:39,476 | INFO | core.translator | Translation Engine initialized
+2026-10-02 00:55:39,481 | INFO | core.database | Database initialized successfully
+2026-10-02 00:56:42,113 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-02 00:56:43,411 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-02 00:56:51,772 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-02 00:56:53,135 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-02 00:59:39,661 | INFO | __main__ | Starting Translation Pro v2.0.0
+2026-10-02 00:59:39,905 | INFO | core.translator | Translation Engine initialized
+2026-10-02 00:59:39,908 | INFO | core.database | Database initialized successfully
+2026-10-02 01:00:50,376 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-02 01:00:51,589 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-02 01:00:59,861 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-02 01:01:01,089 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-02 01:01:11,658 | INFO | comtypes.client._code_cache | Imported existing <module 'comtypes.gen' from 'C:\\Users\\Taha\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-10-02 01:01:11,658 | INFO | comtypes.client._code_cache | Using writeable comtypes cache directory: 'C:\Users\Taha\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+2026-10-02 01:01:30,846 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-02 01:01:32,483 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-22 18:33:38,363 | INFO | __main__ | Starting Translation Pro v2.0.0
+2026-10-22 18:33:38,544 | INFO | core.translator | Translation Engine initialized
+2026-10-22 18:33:38,553 | INFO | core.database | Database initialized successfully
+2026-10-22 18:34:57,289 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-22 18:34:58,609 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-22 18:35:08,785 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-22 18:35:09,974 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-10-22 18:35:38,846 | WARNING | core.translator | Google Translate failed: rate limited (HTTP 429) [rate]
+2026-10-22 18:35:40,005 | WARNING | core.translator | Google Translate failed: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d [rate]
+2026-12-26 00:51:03,297 | INFO | __main__ | Starting Translation Pro v2.0.0
+2026-12-26 00:51:03,624 | INFO | core.translator | Translation Engine initialized
+2026-12-26 00:51:03,632 | INFO | core.database | Database initialized successfully
